@@ -1,0 +1,4 @@
+@url = https://urban-potato-7v6rgxgr655hxxvj-3000.app.github.dev/
+
+
+GET {{url}}/api/V1?numero=8
